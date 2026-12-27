@@ -32,7 +32,6 @@ function afficher(liste) {
   liste.forEach(p => {
     container.innerHTML += `
       <div class="fiche">
-        <img src="${p.image}" alt="${p.nom}" loading="lazy">
         <span class="categorie">${p.categorie}</span>
         <h2>${p.nom}</h2>
         <p>${p.description}</p>
