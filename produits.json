@@ -64,7 +64,7 @@
     "categorie": "Weed",
     "prix": 12,
     "description": "L'agrume à la mode",
-    "image": "images/lampe.jpg"
+    "image": "images/yuzu.jpg"
   },
   {
     "nom": "Lemon cherry gelato",
@@ -72,7 +72,8 @@
     "prix": 12,
     "description": "Panier fruité.",
     "image": "images/table.jpg"
-  },  {
+  },
+  {
     "nom": "Bloody Orlando",
     "categorie": "Weed",
     "prix": 12,
@@ -84,6 +85,13 @@
     "categorie": "Weed",
     "prix": 12,
     "description": "the boom",
+    "image": "images/table.jpg"
+  },
+  {
+    "nom": "grapeberry",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "🍇",
     "image": "images/table.jpg"
   },
   {
