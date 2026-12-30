@@ -1,10 +1,22 @@
 [
   {
-    "nom": "Grosse Carresse",
+    "nom": "Petite Caresse",
     "categorie": "Weed",
     "prix": 12,
-    "description": "L'oxymore.",
+    "description": "Petit coup de main",
     "image": "images/chaise.jpg"
+  },  {
+    "nom": "Grosse Caresse",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "Contact chaleureux",
+    "image": "images/table.jpg"
+  },  {
+    "nom": "Ultimate Caresse",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "Giffle de maçon",
+    "image": "images/table.jpg"
   },
   {
     "nom": "Magma x2",
@@ -13,7 +25,68 @@
     "description": "Réchauffe les coeurs",
     "image": "images/table.jpg"
   },
-    {
+  {
+    "nom": "Grapefruit",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "la base.",
+    "image": "images/lampe.jpg"
+  },
+  {
+    "nom": "Skittles",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "Le bonbon en douceur.",
+    "image": "images/lampe.jpg"
+  },
+  {
+    "nom": "Nothern Lights",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "Classique skunky",
+    "image": "images/table.jpg"
+  },  {
+    "nom": "Zushi",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "la base.",
+    "image": "images/lampe.jpg"
+  },
+  {
+    "nom": "Skywalker",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "Classique widow",
+    "image": "images/table.jpg"
+  },
+  {
+    "nom": "Yuzu",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "L'agrume à la mode",
+    "image": "images/lampe.jpg"
+  },
+  {
+    "nom": "Lemon cherry gelato",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "Panier fruité.",
+    "image": "images/table.jpg"
+  },  {
+    "nom": "Bloody Orlando",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "La sanguine",
+    "image": "images/lampe.jpg"
+  },
+  {
+    "nom": "Runtz",
+    "categorie": "Weed",
+    "prix": 12,
+    "description": "the boom",
+    "image": "images/table.jpg"
+  },
+  {
     "nom": "Static 5%",
     "categorie": "Résine",
     "prix": 12,
